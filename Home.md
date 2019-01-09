@@ -40,3 +40,4 @@ Folder structure of the React JS Applcation:
 
 **package.json file**
   it is manages the dependencies
+
